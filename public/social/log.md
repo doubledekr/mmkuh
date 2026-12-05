@@ -6,3 +6,4 @@
 - 2026-12-08 | Kelsey board memo | Chairwoman's memo: "No."
 - 2026-12-09 | Portfolio spotlight | Let's Together
 - 2026-12-10 | Portfolio spotlight | Other Half
+- 2026-12-11 | Leadership intro | "Meet the people (and pug) behind MMKUH." with official headshots
