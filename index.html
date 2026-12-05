@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="MMKUH Corporation. Architecting the future of togetherness.">
+<title>MMKUH Corporation</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE occasion: corporate website, played completely straight
+   IDEA a trillion-dollar conglomerate's investor site, annual-report gravity
+   PICTURE the growth chart: meetings climbing to the edge, revenue flat at zero
+   COLOUR ink #0B0C0E, platinum #E9E9E6, steel #8C9096, one accent of signal white
+   TYPE Inter Tight 600 display + Inter text
+   LAYOUT hero title top-left with figures right, chart full width beneath; phone stacks title, chart, figures */
+:root{color-scheme:dark;--ink:#0B0C0E;--ink2:#15171B;--line:#2A2D33;--plat:#E9E9E6;--steel:#9A9DA3;--dim:#6E7278;--paper:#E9E9E6;--paperInk:#0B0C0E;--paperDim:#4A4D53;--paperLine:#C9CAC6}
+*{box-sizing:border-box;min-width:0}
+html,body{background:var(--ink)}
+body{margin:0;color:var(--plat);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.disp{font-family:'Inter Tight',Inter,sans-serif;font-weight:600;letter-spacing:-.02em;line-height:1.05;margin:0}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:rgba(11,12,14,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-block:14px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--ink);z-index:6}
+.nav{max-width:1240px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand b{font-family:'Inter Tight',sans-serif;font-weight:600;font-size:20px;letter-spacing:.16em}
+.nav nav{display:flex;gap:clamp(14px,2.4vw,32px);flex-wrap:wrap;font-size:14px;color:var(--steel)}
+.nav nav a{text-decoration:none;padding-block:10px}
+.nav nav a:hover{color:var(--plat)}
+.hero h1{font-size:clamp(40px,6.4vw,88px);max-width:14ch}
+.heroTop{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px;align-items:end}
+.lede{font-size:clamp(17px,1.6vw,20px);color:var(--steel);max-width:52ch;margin:24px 0 0}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line)}
+.figs div{padding:18px 0 18px;border-bottom:1px solid var(--line)}
+.figs div:nth-child(odd){padding-right:20px;border-right:1px solid var(--line)}
+.figs div:nth-child(even){padding-left:20px}
+.figs strong{display:block;font-family:'Inter Tight',sans-serif;font-weight:600;font-size:clamp(28px,3vw,40px);letter-spacing:-.02em;white-space:nowrap}
+.figs span{font-size:13px;color:var(--steel)}
+.chartBox{margin-top:48px;border:1px solid var(--line);background:var(--ink2);padding:24px}
+.chartHead{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:baseline}
+.chartHead h2{font-size:clamp(20px,2.2vw,26px)}
+.key{display:flex;gap:20px;font-size:13px;color:var(--steel);flex-wrap:wrap}
+.key i{display:inline-block;width:14px;height:10px;margin-right:8px;vertical-align:middle}
+.fig{position:relative;height:clamp(260px,32vw,380px);margin-top:16px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{font:13px Inter,sans-serif;fill:var(--steel);paint-order:stroke;stroke:var(--ink2);stroke-width:4px}
+.note{font-size:13px;color:var(--dim);margin:14px 0 0}
+.light{background:var(--paper);color:var(--paperInk)}
+.light .sub{color:var(--paperDim)}
+.secHead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:end;margin-bottom:48px}
+.secHead h2{font-size:clamp(32px,4.2vw,56px)}
+.sub{font-size:17px;color:var(--steel);margin:0;max-width:56ch}
+.cos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--paperInk)}
+.co{padding:28px 28px 32px 0;display:flex;flex-direction:column;gap:14px}
+.co+.co{padding-left:28px;border-left:1px solid var(--paperLine)}
+.co .mono{width:64px;height:64px;display:grid;place-items:center;background:var(--paperInk);color:var(--paper);font-family:'Inter Tight',sans-serif;font-weight:600;font-size:22px;letter-spacing:.06em}
+.co.next .mono{background:transparent;border:1.5px dashed var(--paperDim);color:var(--paperDim)}
+.co h3{font-size:28px}
+.co p{margin:0;color:var(--paperDim)}
+.status{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;margin-top:auto;padding-top:12px}
+.status i{width:8px;height:8px;border-radius:50%;background:#1E8E4F}
+.co.next .status i{background:#B7791F}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.pillars div{background:var(--ink);padding:32px 28px 36px}
+.pillars .big{font-family:'Inter Tight',sans-serif;font-weight:600;font-size:clamp(64px,8vw,112px);line-height:.9;letter-spacing:-.03em}
+.pillars h3{font-size:24px;margin:20px 0 10px}
+.pillars p{margin:0;color:var(--steel)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px)}
+.leader{display:grid;grid-template-columns:120px minmax(0,1fr);gap:24px;align-items:start;border-top:2px solid var(--paperInk);padding-top:28px}
+.portrait{width:120px;height:150px;background:var(--paperInk);display:grid;place-items:end center;overflow:hidden}
+.leader h3{font-size:30px}
+.titles{margin:10px 0 0;padding:0;list-style:none;color:var(--paperDim);font-size:15px;columns:2;column-gap:20px}
+.titles li{padding-block:3px;border-bottom:1px solid var(--paperLine);break-inside:avoid}
+.news{border-top:2px solid var(--paperInk)}
+.news article{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:20px;padding-block:18px;border-bottom:1px solid var(--paperLine)}
+.news time{font-size:13px;color:var(--paperDim);white-space:nowrap;padding-top:3px;font-variant-numeric:tabular-nums}
+.news h4{margin:0;font-size:17px;font-weight:600;line-height:1.35}
+.esg{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px;align-items:center}
+.esg h2{font-size:clamp(32px,4.2vw,56px)}
+.goal{border:1px solid var(--line);padding:24px}
+.goal .row{display:flex;justify-content:space-between;font-size:14px;color:var(--steel);margin-bottom:10px}
+.track{height:14px;background:var(--line);position:relative}
+.track b{position:absolute;inset:0 auto 0 0;width:100%;background:var(--plat)}
+.cta{text-align:left;border-top:1px solid var(--line)}
+.cta h2{font-size:clamp(36px,5vw,72px);max-width:16ch}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;background:var(--plat);color:var(--ink);font-weight:600;text-decoration:none;margin-top:28px;border:0;font:600 16px Inter,sans-serif;cursor:pointer}
+.btn:hover{background:#fff}
+#ok{margin:16px 0 0;color:var(--steel)}
+footer{border-top:1px solid var(--line);font-size:13px;color:var(--dim)}
+.foot{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:32px}
+.foot h5{margin:0 0 10px;font-size:13px;color:var(--steel);font-weight:600}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.legal{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:900px){.heroTop,.secHead,.split,.esg{grid-template-columns:minmax(0,1fr);gap:28px}.foot{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.cos,.pillars{grid-template-columns:minmax(0,1fr)}.co,.co+.co{padding:24px 0;border-left:0;border-bottom:1px solid var(--paperLine)}.nav nav{width:100%;gap:18px}.titles{columns:1}}
+@media(max-width:480px){.leader{grid-template-columns:minmax(0,1fr)}.news article{grid-template-columns:minmax(0,1fr);gap:4px}.chartBox{padding:16px}}
+</style>
+</head>
+<body>
+
+<header class="top">
+<div class="nav">
+<a class="brand" href="#top" aria-label="MMKUH Corporation home">
+<svg width="34" height="34" viewBox="0 0 100 100" aria-hidden="true"><rect x="4" y="4" width="92" height="92" fill="none" stroke="#E9E9E6" stroke-width="6"/><polyline points="20,74 20,26 35,52 50,26 65,52 80,26 80,74" fill="none" stroke="#E9E9E6" stroke-width="9" stroke-linejoin="miter" stroke-linecap="square"/></svg>
+<b>MMKUH</b>
+</a>
+<nav aria-label="Main">
+<a href="#companies">Companies</a>
+<a href="#principles">Principles</a>
+<a href="#leadership">Leadership</a>
+<a href="#investors">Investors</a>
+<a href="#sustainability">Sustainability</a>
+</nav>
+</div>
+</header>
+
+<main id="top">
+<section class="band hero">
+<div class="wrap">
+<div class="heroTop">
+<div>
+<h1 class="disp">Architecting the future of togetherness.</h1>
+<p class="lede">MMKUH Corporation is a vertically integrated relationship-infrastructure company. We deploy frontier technology to engineer scalable, human-centered synergy ecosystems that catalyze real-world integration across the full relationship lifecycle, converting shared intent into shared experience at global scale.</p>
+</div>
+<div class="figs" aria-label="Key figures">
+<div><strong>$4.2T</strong><span>Market cap, as estimated in a meeting</span></div>
+<div><strong>3</strong><span>Employees, worldwide. One has final say. One is a pug.</span></div>
+<div><strong>14,000</strong><span>Meetings held, FY2026</span></div>
+<div><strong>$0.00</strong><span>Net income, ahead of guidance</span></div>
+</div>
+</div>
+<div class="chartBox">
+<div class="chartHead">
+<h2 class="disp">Meetings are up 11,567% since 2025. Revenue held steady.</h2>
+<div class="key"><span><i style="background:#E9E9E6"></i>Meetings held</span><span><i style="background:#B7791F;height:3px"></i>Revenue</span></div>
+</div>
+<div class="fig" id="chart" role="img" aria-label="Meetings per quarter rising from 120 to 14,000 while revenue stays at zero"></div>
+<p class="note">Quarterly, Q1 2025 to Q4 2026. Figures are illustrative and not audited, mostly because nobody asked.</p>
+</div>
+</div>
+</section>
+
+<section class="band light" id="companies">
+<div class="wrap">
+<div class="secHead">
+<h2 class="disp">Our family of companies</h2>
+<p class="sub">Each MMKUH portfolio company leverages proprietary engagement technology to reduce decision latency between stakeholders and unlock in-person value creation.</p>
+</div>
+<div class="cos">
+<div class="co">
+<div class="mono" aria-hidden="true">LT</div>
+<h3 class="disp"><a href="https://letstogether.app" style="text-decoration:none">Let's Together</a></h3>
+<p>Our flagship discovery-and-coordination platform. Let's Together aggregates hyperlocal events, bars and restaurants and unifies multi-stakeholder travel planning, so couples and friends can move from shared intent to shared itinerary. Grammatically bold. Strategically inevitable.</p>
+<a href="https://letstogether.app" style="font-weight:600;font-size:15px">Visit letstogether.app</a>
+<div class="status"><i></i>Operating</div>
+</div>
+<div class="co">
+<div class="mono" aria-hidden="true">OH</div>
+<h3 class="disp"><a href="https://otherhalf.party" style="text-decoration:none">Other Half</a></h3>
+<p>A consumer product for the half of you that isn't you. Synergy, at the household level.</p>
+<a href="https://otherhalf.party" style="font-weight:600;font-size:15px">Visit otherhalf.party</a>
+<div class="status"><i></i>Operating</div>
+</div>
+<div class="co next">
+<div class="mono" aria-hidden="true">?</div>
+<h3 class="disp">Whatever's next</h3>
+<p>Our next venture is currently in stealth, which is to say it has not been thought of yet. We are very excited about it.</p>
+<div class="status"><i></i>In a meeting</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band" id="principles">
+<div class="wrap">
+<div class="secHead">
+<h2 class="disp">Mostly Meetings, Kinda Unprofitable, Honestly.</h2>
+<p class="sub">Three words guide everything we do. Five, if you count the commas. Our principles were proposed by one co-founder and approved by the other, which is the only approval that counts.</p>
+</div>
+<div class="pillars">
+<div><div class="big">M</div><h3 class="disp">Mostly Meetings</h3><p>Every great company starts with an idea. Ours starts with a calendar invite to discuss whether to have an idea.</p></div>
+<div><div class="big">KU</div><h3 class="disp">Kinda Unprofitable</h3><p>Profit is a lagging indicator. So far it is lagging by about the entire company.</p></div>
+<div><div class="big">H</div><h3 class="disp">Honestly</h3><p>We hold ourselves to the highest standard of transparency. You are reading it right now.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band light" id="leadership">
+<div class="wrap split">
+<div>
+<h2 class="disp" style="font-size:clamp(32px,4.2vw,56px);margin-bottom:28px">Leadership</h2>
+<div class="leader">
+<div class="portrait" aria-hidden="true"><svg width="120" height="130" viewBox="0 0 120 130"><circle cx="60" cy="48" r="26" fill="#2A2D33"/><path d="M14 130c4-34 22-50 46-50s42 16 46 50z" fill="#2A2D33"/></svg></div>
+<div>
+<h3 class="disp">Dave Maxwell</h3>
+<ul class="titles">
+<li>Co-Founder</li><li>Chief Executive Officer</li><li>Chief Financial Officer</li><li>Chief Operating Officer</li><li>Head of Meetings</li><li>Board Member (non-voting)</li><li>Intern</li>
+</ul>
+</div>
+</div>
+<div class="leader" style="margin-top:28px">
+<div class="portrait" aria-hidden="true"><svg width="120" height="130" viewBox="0 0 120 130"><path d="M26 70c-4-40 12-58 34-58s38 18 34 58z" fill="#2A2D33"/><circle cx="60" cy="48" r="24" fill="#3A3D43"/><path d="M14 130c4-34 22-50 46-50s42 16 46 50z" fill="#2A2D33"/></svg></div>
+<div>
+<h3 class="disp">Kelsey Murphy</h3>
+<ul class="titles">
+<li>Co-Founder</li><li>Chairwoman of the Board</li><li>Chief Vision Officer</li><li>Chief Veto Officer</li><li>Sole Voting Shareholder</li><li>Head of Final Say</li><li>The Entire Approval Process</li><li>Head of &ldquo;We&rsquo;ll See&rdquo;</li>
+</ul>
+<p style="margin:14px 0 0;color:var(--paperDim);font-size:15px">Every MMKUH product ships only after her review. No product has ever shipped without it. Several have not shipped because of it.</p>
+</div>
+</div>
+<div class="leader" style="margin-top:28px">
+<div class="portrait" aria-hidden="true"><svg width="120" height="130" viewBox="0 0 120 130"><ellipse cx="60" cy="118" rx="46" ry="30" fill="#2A2D33"/><path d="M24 52c-8 2-12 16-6 24l10-8z" fill="#1A1C20"/><path d="M96 52c8 2 12 16 6 24l-10-8z" fill="#1A1C20"/><ellipse cx="60" cy="64" rx="36" ry="32" fill="#3A3D43"/><ellipse cx="60" cy="76" rx="18" ry="14" fill="#1A1C20"/><circle cx="46" cy="58" r="5" fill="#0B0C0E"/><circle cx="74" cy="58" r="5" fill="#0B0C0E"/><path d="M48 46q12-6 24 0" stroke="#2A2D33" stroke-width="3" fill="none"/></svg></div>
+<div>
+<h3 class="disp">Levi</h3>
+<ul class="titles">
+<li>Chief Morale Officer</li><li>Head of Security</li><li>Director of Snack Procurement</li><li>VP, Floor Operations</li><li>Chief Nap Officer</li><li>Emotional Support Executive</li>
+</ul>
+<p style="margin:14px 0 0;color:var(--paperDim);font-size:15px">Levi has attended every meeting in company history and slept through all of them. Compensation is paid in treats. He reports directly to the Chairwoman, and only pretends to report to the CEO.</p>
+</div>
+</div>
+</div>
+<div id="investors">
+<h2 class="disp" style="font-size:clamp(32px,4.2vw,56px);margin-bottom:28px">Investor relations</h2>
+<div class="news">
+<article><time>Dec 2026</time><h4>MMKUH reports record quarter of meetings; revenue described as "a conversation for next quarter"</h4></article>
+<article><time>Dec 2026</time><h4>Kelsey Murphy confirmed as sole voting member of the board after a unanimous vote of one</h4></article>
+<article><time>Nov 2026</time><h4>Levi named Chief Morale Officer; first act in office was a four-hour nap on the conference couch</h4></article>
+<article><time>Nov 2026</time><h4>Board approves logo, slogan and website in a single historic session lasting nine minutes</h4></article>
+<article><time>Oct 2026</time><h4>MMKUH announces strategic realignment of priorities, then a meeting to align on the realignment</h4></article>
+<article><time>Sep 2026</time><h4>Company opens new global headquarters in the founder's apartment, citing "proximity to snacks"</h4></article>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band" id="sustainability">
+<div class="wrap esg">
+<div>
+<h2 class="disp">Committed to net-zero profit by 2030.</h2>
+<p class="sub" style="margin-top:20px">We are proud to report that we reached this target early and have held it every quarter since founding. Our carbon footprint is one laptop and a phone charger.</p>
+</div>
+<div class="goal" aria-label="Net-zero profit goal progress">
+<div class="row"><span>Net-zero profit target</span><span>100% achieved</span></div>
+<div class="track"><b></b></div>
+<div class="row" style="margin:18px 0 10px"><span>Meetings with clear outcomes</span><span>3%</span></div>
+<div class="track"><b style="width:3%"></b></div>
+</div>
+</div>
+</section>
+
+<section class="band cta">
+<div class="wrap">
+<h2 class="disp">Let's take this offline.</h2>
+<p class="sub" style="margin-top:20px">Partners, investors and anyone with a free 30 minutes are welcome. We will circle back.</p>
+<button class="btn" id="book" type="button">Request a meeting</button>
+<p id="ok" hidden>Request received. We have scheduled a meeting to discuss your meeting.</p>
+</div>
+</section>
+</main>
+
+<footer class="band">
+<div class="wrap">
+<div class="foot">
+<div>
+<div class="brand"><svg width="28" height="28" viewBox="0 0 100 100" aria-hidden="true"><rect x="4" y="4" width="92" height="92" fill="none" stroke="#9A9DA3" stroke-width="6"/><polyline points="20,74 20,26 35,52 50,26 65,52 80,26 80,74" fill="none" stroke="#9A9DA3" stroke-width="9" stroke-linecap="square"/></svg><b style="color:var(--steel);font-size:16px">MMKUH</b></div>
+<p style="margin:14px 0 0;max-width:36ch">MMKUH Corporation. Ticker: MKA. Headquartered in Detroit, Michigan, and in several group chats.</p>
+</div>
+<div><h5>Companies</h5><ul><li><a href="https://letstogether.app">Let's Together</a></li><li><a href="https://otherhalf.party">Other Half</a></li><li>Whatever's next</li></ul></div>
+<div><h5>Corporate</h5><ul><li><a href="#principles">Principles</a></li><li><a href="#leadership">Leadership</a></li><li><a href="#sustainability">Sustainability</a></li></ul></div>
+<div><h5>Investors</h5><ul><li><a href="#investors">Press releases</a></li><li>Annual report (in a meeting)</li><li>Stock price (yes)</li></ul></div>
+</div>
+<div class="legal">
+<span>© 2026 MMKUH Corporation. All rights reserved, some of them on purpose.</span>
+<span>Forward-looking statements: we are looking forward.</span>
+</div>
+</div>
+</footer>
+
+<script>
+{
+const q=["Q1 25","Q2 25","Q3 25","Q4 25","Q1 26","Q2 26","Q3 26","Q4 26"];
+const m=[120,310,640,1300,2600,4800,8900,14000];
+const s=document.getElementById('chart');
+const draw=()=>{
+const W=s.clientWidth,H=s.clientHeight,L=8,R=W<520?70:110,T=34,B=30;
+const w=W-L-R,h=H-T-B,max=15000;
+const x=i=>L+i*(w/(m.length-1)),y=v=>T+h-(v/max)*h;
+let d=`M${x(0)},${T+h}`;
+m.forEach((v,i)=>{d+=` L${x(i)},${y(v)}`;});
+d+=` L${x(m.length-1)},${T+h} Z`;
+const ticks=[0,5000,10000,15000].map(v=>`<line x1="${L}" x2="${L+w}" y1="${y(v)}" y2="${y(v)}" stroke="#2A2D33"/>`).join('');
+const xl=q.map((t,i)=>(W<520&&i%2)?'':`<text x="${x(i)}" y="${H-8}" text-anchor="${i===0?'start':i===q.length-1?'end':'middle'}">${t}</text>`).join('');
+const lx=x(5),ly=y(4800);
+s.innerHTML=`<svg aria-hidden="true">${ticks}<path d="${d}" fill="#E9E9E6" opacity=".92"/>
+<line x1="${L}" x2="${L+w}" y1="${T+h-1.5}" y2="${T+h-1.5}" stroke="#B7791F" stroke-width="3"/>
+<circle cx="${x(7)}" cy="${y(14000)}" r="5" fill="#E9E9E6"/>
+<text x="${x(7)+10}" y="${y(14000)+5}" style="fill:#E9E9E6;font-weight:600">14,000</text>
+<text x="${L+w+10}" y="${T+h+4}" style="fill:#D9A441;font-weight:600">$0</text>
+${W>=520?`<line x1="${lx}" y1="${ly-6}" x2="${lx-40}" y2="${T+20}" stroke="#9A9DA3"/><text x="${lx-46}" y="${T+16}" text-anchor="end">Q2 26: meeting about having fewer meetings</text>`:''}
+${xl}</svg>`;
+};
+const ro=new ResizeObserver(draw);ro.observe(s);
+const b=document.getElementById('book'),ok=document.getElementById('ok');
+b.addEventListener('click',()=>{ok.hidden=false;b.textContent='Meeting requested';});
+}
+</script>
+</body>
+</html>
