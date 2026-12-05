@@ -1,0 +1,8 @@
+# MMKUH Instagram post log
+
+- 2026-12-05 | Launch press release | "MMKUH Corporation is now public." (on Instagram)
+- 2026-12-06 | Levi executive update | Levi appointed Chief Morale Officer
+- 2026-12-07 | Fake earnings | Q4 FY2026: 14,000 meetings, $0 revenue
+- 2026-12-08 | Kelsey board memo | Chairwoman's memo: "No."
+- 2026-12-09 | Portfolio spotlight | Let's Together
+- 2026-12-10 | Portfolio spotlight | Other Half
