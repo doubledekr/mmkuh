@@ -8,3 +8,4 @@
 - 2026-12-10 | Portfolio spotlight | Other Half
 - 2026-12-11 | Leadership intro | "Meet the people (and pug) behind MMKUH." with official headshots
 - 2026-12-12 | Corporate values (holiday) | "Our values, holiday edition." (scheduled Mon 2026-12-14 12:15 PM ET)
+- 2026-12-19 | Portfolio spotlight / press release (holiday parties, Other Half) | "Holiday small talk has been deprecated." (scheduled Mon 2026-12-21 12:15 PM ET)
